@@ -30,31 +30,8 @@ Sia (She Is Always-here) is an interactive web-based chatbot that blends fun, in
 
 ---
 
-## 🚀 Getting Started
 
-### 1. Clone the Repository
 
-```bash
-git clone https://github.com/Ad-tech1009/Sia-Chatbot.git
-cd Sia-Chatbot
-```
-2. 🧠 LLM Backend Setup (llm_server)
-⚠️ Make sure you have Ollama installed and the Mistral model available.
-```bash
-cd llm_server
-pip install -r requirements.txt
-ollama run mistral  # Ensure Mistral is pulled and running
-python server.py    # Starts FastAPI server on port 8000
-```
-
-3. 🌐 Frontend Setup (sia_frontend)
-```bash
-Copy
-Edit
-cd sia_frontend
-npm install
-npm run dev  # Runs on http://localhost:5173
-```
 
 🧩 Technologies Used
 
@@ -62,19 +39,8 @@ Frontend: React.js, Tailwind CSS, Vite
 
 Backend: Python, FastAPI, Ollama, LangChain
 
-Vector DB: ChromaDB
-
 Model: Mistral (via Ollama)
 
-📸 Screenshots
-![Screenshot 2025-04-20 220341](https://github.com/user-attachments/assets/1aa67f6f-d5ee-4afd-86df-adee8f2406e6)
-
-![image](https://github.com/user-attachments/assets/384177e2-1a65-4573-bb3e-af33b2b36171)
 
 
-🤝 Contributions
-Feel free to open issues, submit PRs, or suggest features.
-Let’s make Sia smarter and more fun together 🙌
 
-✨ Author
-Made by Ad-tech1009 

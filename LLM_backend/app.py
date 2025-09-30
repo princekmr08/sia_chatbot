@@ -3,13 +3,13 @@ from langchain_core.output_parsers import StrOutputParser
 import streamlit as st
 import os
 from langchain_community.llms import Ollama
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
 
-load_dotenv()
-# for langsmith tracking
-os.environ["LANGCHAIN_API_KEY"] = os.getenv("LANGSMITH_API_KEY")
-os.environ["LANGCHAIN_PROJECT"] = os.getenv("LANGSMITH_PROJECT")
-os.environ["LANGCHAIN_TRACING_V2"] = os.getenv("LANGSMITH_TRACING")
+# load_dotenv()
+# # for langsmith tracking
+# os.environ["LANGCHAIN_API_KEY"] = os.getenv("LANGSMITH_API_KEY")
+# os.environ["LANGCHAIN_PROJECT"] = os.getenv("LANGSMITH_PROJECT")
+# os.environ["LANGCHAIN_TRACING_V2"] = os.getenv("LANGSMITH_TRACING")
 
 def LLamaResponse(user_input):
     prompt = ChatPromptTemplate.from_messages(
